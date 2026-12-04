@@ -3,13 +3,13 @@ export default function Hero() {
     <section
       id="top"
       aria-labelledby="hero-heading"
-      className="relative z-10 px-4 pt-4 pb-3 text-center sm:px-6 sm:pt-8 sm:pb-6 lg:px-8 lg:pt-8 lg:pb-8"
+      className="relative z-10 px-4 pt-2.5 pb-3 text-center sm:px-6 sm:pt-5 sm:pb-5 lg:px-8 lg:pt-6 lg:pb-7"
     >
       <div className="mx-auto max-w-2xl">
         <img
           src="/logo.png"
           alt="Entrain Academy"
-          className="mx-auto mb-3 h-11 w-auto object-contain sm:mb-4 sm:h-14 lg:h-16"
+          className="mx-auto mb-2 h-11 w-auto object-contain sm:mb-3 sm:h-14 lg:h-16"
         />
 
         <h1

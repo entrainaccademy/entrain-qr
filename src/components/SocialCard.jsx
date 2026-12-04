@@ -54,10 +54,10 @@ export default function SocialCard({
         aria-hidden="true"
         className={`pointer-events-none absolute -right-4 -bottom-3 opacity-55 transition-transform duration-300 group-hover:scale-105 ${styles.watermarkColor}`}
       >
-        <IconComponent className="h-24 w-24 sm:h-28 sm:w-28" strokeWidth={1.25} />
+        <IconComponent className="h-24 w-24 sm:h-28  sm:w-28" strokeWidth={1.25} />
       </div>
 
-      <div className="relative z-10 flex h-full flex-col">
+      <div className="relative z-10 flex h-full   flex-col">
         <div className="mb-1.5 flex items-center gap-2.5 sm:mb-3 sm:gap-3">
           <div
             className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg transition-transform duration-200 group-hover:scale-105 sm:h-10 sm:w-10 sm:rounded-xl ${styles.iconBox}`}
