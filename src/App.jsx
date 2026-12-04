@@ -40,7 +40,7 @@ export default function App() {
           className="relative z-10 px-4 pb-6 sm:px-6 sm:pb-10 lg:px-8 lg:pb-12"
         >
           <div className="mx-auto max-w-6xl">
-            <div className="flex flex-wrap justify-center gap-4 sm:gap-6 min-[1025px]:grid min-[1025px]:grid-cols-3 min-[1025px]:gap-7">
+            <div className="flex flex-wrap justify-center gap-6 sm:gap-6 min-[1025px]:grid min-[1025px]:grid-cols-3 min-[1025px]:gap-7">
               {socialLinks.map((item) => (
                 <div
                   key={item.id}
