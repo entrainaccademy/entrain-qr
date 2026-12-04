@@ -3,7 +3,7 @@ export default function Hero() {
     <section
       id="top"
       aria-labelledby="hero-heading"
-      className="relative z-10 px-4 pt-2.5 pb-3 text-center sm:px-6 sm:pt-5 sm:pb-5 lg:px-8 lg:pt-6 lg:pb-7"
+      className="relative z-10 px-4 pt-8  pb-5 text-center sm:px-6 sm:pt-5 sm:pb-5 lg:px-8 lg:pt-6 lg:pb-7"
     >
       <div className="mx-auto max-w-2xl">
         <img
